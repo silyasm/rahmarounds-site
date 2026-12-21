@@ -1,0 +1,455 @@
+First Name,Last Name,Status,Season,Club,Primary Position,Secondary Position 1,Secondary Position 2,Secondary Position 3,Speed,Ball Control,Balance,Carrying,Composure,Finishing,Long Shots,Crossing,Short Passing,Vision,Heading,Tackling,Awareness,Goalkeeping,Max
+Jay-Jay,Okocha,Former,2003-2004,Bolton Wanderers,CAM,RW,CM,,82,98,95,86,84,75,88,81,84,86,39,36,39,11,94
+Dennis,Bergkamp,Former,1997-1998,Arsenal,CF,CAM,ST,,76,98,90,82,96,92,84,83,92,96,62,32,36,17,92
+Dimitar,Berbatov,Former,2010-2011,Manchester United,ST,CF,,,71,97,84,74,95,89,79,72,85,85,76,18,22,17,88
+Eden,Hazard,Former,2014-2015,Chelsea,LW,CAM,RW,,90,98,97,93,91,85,82,83,88,89,50,32,35,13,95
+Paul,Gascoigne,Former,1990-1991,Tottenham Hotspur,CAM,CM,,,77,94,93,95,84,78,86,84,89,92,55,52,55,15,95
+Bukayo,Saka,Current,2026-2027,Arsenal,RW,RW,LW,LB,87,89,87,85,87,84,80,92,88,87,58,60,64,16,
+David,Silva,Former,2011-2012,Manchester City,CAM,CM,LW,RW,74,97,96,85,92,77,75,84,94,95,48,45,55,11,94
+Cristiano,Ronaldo,Former,2007-2008,Manchester United,LW,ST,RW,,92,95,93,91,95,95,93,84,81,82,88,30,33,21,96
+Mesut,Ozil,Former,2015-2016,Arsenal,CAM,RW,LW,,74,95,88,80,86,73,70,90,95,98,38,28,34,12,95
+Thierry,Henry,Former,2003-2004,Arsenal,ST,LW,,,95,94,91,92,96,96,88,82,85,86,68,32,36,20,95
+David,Ginola,Former,1998-1999,Tottenham Hotspur,LW,RW,CAM,,84,95,91,86,82,78,84,88,84,84,42,33,36,18,92
+Hatem,Ben Arfa,Former,2011-2012,Newcastle United,RW,CAM,LW,,82,95,93,84,78,76,84,81,78,82,36,27,30,11,91
+Riyad,Mahrez,Former,2015-2016,Leicester City,RW,RW,,,81,95,90,77,85,80,84,88,86,88,48,39,42,12,87
+Gianfranco,Zola,Former,1996-1997,Chelsea,CF,CAM,ST,,80,95,96,84,92,86,86,84,88,92,49,27,29,9,92
+Arjen,Robben,Former,2004-2005,Chelsea,RW,LW,,,93,94,92,89,88,87,92,82,82,83,38,28,32,15,93
+Paolo,Di Canio,Former,1999-2000,West Ham United,CF,ST,CAM,,77,93,88,79,89,87,84,77,86,91,49,27,29,13,89
+Eric,Cantona,Former,1993-1994,Manchester United,CF,ST,CAM,,77,93,86,80,95,89,84,80,88,93,78,32,36,19,89
+Mousa,Dembele,Former,2017-2018,Tottenham Hotspur,CM,CDM,CAM,,74,91,93,98,89,68,78,72,89,83,75,86,84,19,88
+Kevin,De Bruyne,Former,2022-2023,Manchester City,CM,CAM,,,73,89,84,93,93,87,95,98,96,99,52,69,70,10,97
+Glenn,Hoddle,Former,1993-1994,Chelsea,CAM,CM,SW,,65,93,86,79,92,80,88,88,94,96,59,56,64,17,93
+Matt,Le Tissier,Former,1993-1994,Southampton,CAM,CF,ST,,64,93,84,79,97,92,95,84,90,92,48,24,28,15,92
+Reece,James,Current,2026-2027,Chelsea,RB,RWB,CB,CDM,81,78,80,82,82,62,78,86,84,82,80,84,83,19,
+Ryan,Giggs,Former,1998-1999,Manchester United,LW,LW,CM,,89,92,90,87,85,79,78,95,90,92,58,46,52,17,93
+Sergio,Aguero,Former,2011-2012,Manchester City,ST,CF,,,88,93,94,85,94,95,86,69,83,80,68,24,28,11,92
+Luis,Suarez,Former,2013-2014,Liverpool,ST,CF,RW,,85,93,91,87,94,95,91,78,84,86,78,32,35,19,93
+Robert,Pires,Former,2001-2002,Arsenal,LW,LW,CAM,,84,92,89,84,90,85,80,85,89,90,48,39,42,19,90
+Robin,van Persie,Former,2011-2012,Arsenal,ST,RW,CF,,80,93,84,78,94,94,91,82,83,84,74,24,26,16,92
+Luka,Modric,Former,2010-2011,Tottenham Hotspur,CM,CAM,CDM,,71,92,91,91,92,74,86,85,94,95,54,76,82,9,92
+Paul,Scholes,Former,2002-2003,Manchester United,CM,CAM,CDM,,66,88,84,78,94,82,96,91,98,98,68,52,78,11,97
+Mohamed,Salah,Former,2017-2018,Liverpool,RW,ST,,,94,93,92,87,92,92,86,81,83,84,60,36,40,14,94
+Ruud,Gullit,Former,1995-1996,Chelsea,CM,CF,CAM,CDM,84,89,87,95,90,83,85,88,92,92,90,78,80,26,91
+Joe,Cole,Former,2005-2006,Chelsea,CAM,LW,RW,LW,82,91,91,82,79,74,79,80,83,83,43,40,43,13,88
+Samir,Nasri,Former,2010-2011,Arsenal,CAM,LW,RW,CM,78,91,90,83,79,74,79,80,88,86,48,45,48,14,88
+David,Beckham,Former,1998-1999,Manchester United,RW,CM,RW,,78,83,84,75,90,80,94,99,95,96,60,62,66,19,97
+Yaya,Toure,Former,2013-2014,Manchester City,CM,CDM,CAM,CB,76,86,82,97,90,80,91,80,92,91,84,85,85,22,91
+Cesc,Fabregas,Former,2009-2010,Arsenal,CM,CAM,CDM,,67,88,83,79,91,80,79,88,96,98,54,66,74,16,95
+Wayne,Rooney,Former,2009-2010,Manchester United,ST,CF,CAM,CM,85,88,86,90,92,94,94,82,87,89,80,53,55,17,94
+Steve,McManaman,Former,1995-1996,Liverpool,RW,LW,CAM,CM,85,89,87,87,76,75,76,84,83,84,54,45,48,19,88
+Pascal,Gross,Current,2026-2027,Brighton & Hove Albion,CM,CDM,CAM,RB,61,82,78,73,84,70,77,90,88,88,64,75,74,16,
+John,Barnes,Former,1994-1995,Liverpool,LW,LW,CM,,82,89,87,87,84,81,83,85,84,84,53,44,47,16,87
+Peter,Beardsley,Former,1993-1994,Newcastle United,CF,CAM,ST,,77,89,87,81,87,85,82,81,88,90,58,36,38,12,86
+Leif,Davis,Current,2026-2027,Ipswich Town,LB,LWB,LW,,82,73,76,72,70,51,60,90,81,78,73,79,79,19,
+Bruno,Fernandes,Current,2026-2027,Manchester United,CAM,CM,RW,,67,86,81,80,88,82,88,88,90,94,62,68,72,16,
+Pedro,Porro,Current,2026-2027,Tottenham Hotspur,RB,RWB,,,83,78,80,80,76,60,78,88,84,84,72,82,80,15,
+Frank,Lampard,Former,2009-2010,Chelsea,CM,CAM,,,71,83,82,89,96,93,95,86,92,93,72,76,81,19,95
+Marc,Overmars,Former,1997-1998,Arsenal,LW,RW,,,95,84,89,80,80,81,79,84,79,79,43,34,37,12,95
+Gareth,Bale,Former,2012-2013,Tottenham Hotspur,RW,LW,LB,LWB,94,86,86,92,89,89,95,87,82,82,82,48,52,22,94
+Nico,O'Reilly,Current,2026-2027,Manchester City,LB,LWB,LW,CM,84,76,77,81,71,52,61,88,82,78,79,85,85,26,
+Andy,Robertson,Current,2026-2027,Tottenham Hotspur,LB,LWB,,,81,74,78,74,70,51,60,88,81,78,70,79,80,17,
+Gabriel,Gudmundsson,Current,2026-2027,Leeds United,LB,LWB,LW,,84,70,76,71,59,40,49,88,78,74,73,79,79,12,
+Ian,Maatsen,Current,2026-2027,Aston Villa,LB,LWB,LW,,88,78,82,76,72,54,63,87,77,73,70,76,76,12,
+Dele,Alli,Former,2016-2017,Tottenham Hotspur,CAM,CF,LW,CM,82,84,83,85,86,88,82,81,89,91,72,32,36,8,88
+Amar,Dedic,Current,2026-2027,Newcastle United,RB,RWB,LB,LWB,73,73,75,75,67,48,57,87,80,76,77,83,83,13,
+Tomas,Rosicky,Former,2007-2008,Arsenal,CAM,CM,LW,RW,81,89,86,84,78,72,82,80,87,87,56,53,56,16,86
+Steven,Gerrard,Former,2008-2009,Liverpool,CM,CAM,CDM,RW,79,83,84,94,91,86,95,93,92,94,74,85,84,20,93
+Dominik,Szoboszlai,Current,2026-2027,Liverpool,CAM,CM,RW,RB,83,81,80,87,82,78,91,86,83,83,77,74,77,20,
+Harry,Wilson,Current,2026-2027,Leeds United,RW,CAM,RW,,77,82,81,76,79,76,89,90,82,81,54,45,48,14,
+Son,Heung-min,Former,2021-2022,Tottenham Hotspur,LW,ST,RW,,89,85,86,83,90,92,91,81,81,81,60,34,38,17,89
+Harry,Kewell,Former,1999-2000,Leeds United,LW,LW,CAM,,85,87,85,82,78,78,84,82,79,80,48,39,42,15,85
+Carlos,Tevez,Former,2010-2011,Manchester City,ST,CF,CAM,,84,88,89,86,88,89,87,67,83,83,70,50,52,14,88
+Declan,Rice,Current,2026-2027,Arsenal,CDM,CM,RB,,79,80,80,91,86,73,88,86,88,85,80,87,86,23,
+Maxim,De Cuyper,Current,2026-2027,Brighton & Hove Albion,LB,LWB,LW,,81,77,79,76,77,58,72,86,80,78,71,77,77,19,
+Patrick,Vieira,Former,2003-2004,Arsenal,CDM,CM,,,81,84,82,96,90,68,76,76,91,89,88,94,92,26,92
+Ryan,Giles,Current,2026-2027,Hull City,LB,LWB,LW,,79,71,75,69,64,46,55,86,75,72,65,71,71,19,
+James,Maddison,Current,2026-2027,Tottenham Hotspur,CAM,RW,CM,,74,88,86,80,84,79,86,85,88,90,57,54,57,14,
+Antoine,Semenyo,Current,2026-2027,Manchester City,RW,LW,RW,LW,86,80,82,85,79,81,83,85,81,80,35,26,29,11,
+Fernando,Torres,Former,2007-2008,Liverpool,ST,,,,91,84,85,89,90,92,84,64,78,75,78,24,26,18,91
+Dejan,Kulusevski,Current,2026-2027,Tottenham Hotspur,CAM,RW,ST,CM,79,85,82,89,81,80,81,85,83,84,63,57,60,19,
+Damien,Duff,Former,2004-2005,Chelsea,LW,RW,LW,RW,86,87,88,81,74,74,73,82,78,77,53,44,47,13,86
+Matty,Cash,Current,2026-2027,Aston Villa,RB,RWB,RW,,82,71,77,73,73,55,64,85,75,71,73,79,79,20,
+Martin,Odegaard,Current,2026-2027,Arsenal,CAM,CM,RW,,73,89,86,82,84,72,80,84,92,94,54,62,68,16,
+Pedro,Neto,Current,2026-2027,Chelsea,RW,LW,RW,LW,92,82,84,82,75,76,74,84,78,76,65,56,59,12,
+Daniel,Munoz,Current,2026-2027,Nottingham Forest,RB,RWB,RW,,84,71,78,74,75,57,66,84,74,70,75,81,81,18,
+Matheus,Nunes,Current,2026-2027,Manchester City,RB,CM,CDM,RWB,85,76,76,80,74,55,64,84,81,77,78,84,84,13,
+Thomas,Meunier,Current,2026-2027,Sunderland,RB,RWB,RW,,70,68,74,70,73,55,64,84,74,70,72,78,78,22,
+Harry,Kane,Former,2020-2021,Tottenham Hotspur,ST,,,,80,86,80,78,96,97,93,83,89,91,85,34,38,13,96
+Lewis,Hall,Current,2026-2027,Newcastle United,LB,LWB,CM,,79,79,79,80,73,54,63,84,80,78,72,78,78,17,
+Malo,Gusto,Current,2026-2027,Chelsea,RB,RWB,LB,,88,74,79,75,61,43,52,84,77,73,73,79,79,18,
+Diogo,Dalot,Current,2026-2027,Manchester United,RB,RWB,LB,LWB,79,72,75,74,61,43,52,84,77,73,75,81,81,12,
+Bryan,Robson,Former,1992-1993,Manchester United,CM,CAM,CDM,,77,81,82,87,88,82,86,80,87,86,85,83,83,18,86
+Noussair,Mazraoui,Current,2026-2027,Manchester United,RB,RWB,LB,LWB,75,78,78,78,60,42,51,84,77,73,76,82,82,15,
+Teddy,Sheringham,Former,1992-1993,Tottenham Hotspur,CF,ST,CAM,,74,87,83,72,92,89,79,78,89,90,82,28,30,16,87
+Destiny,Udogie,Current,2026-2027,Tottenham Hotspur,LB,LWB,,,86,76,81,80,70,52,61,83,76,72,73,79,79,21,
+Milos,Kerkez,Current,2026-2027,Liverpool,LB,LWB,,,89,73,78,75,69,51,60,83,76,72,73,79,79,18,
+Eidur,Gudjohnsen,Former,2004-2005,Chelsea,CF,ST,CAM,CM,73,86,82,76,86,83,78,76,85,85,61,39,41,17,83
+Michael,Ballack,Former,2009-2010,Chelsea,CM,CAM,CDM,,71,81,82,86,88,82,90,79,89,88,86,78,80,21,87
+Patrick,Dorgu,Current,2026-2027,Manchester United,LB,LWB,LW,LW,80,71,76,75,66,48,57,83,73,69,69,75,75,19,
+Mark,Viduka,Former,2000-2001,Leeds United,ST,,,,68,86,72,72,88,87,81,64,78,75,84,20,22,17,85
+Xabi,Alonso,Former,2008-2009,Liverpool,CDM,CM,,,62,83,76,72,93,65,89,91,96,96,72,85,90,19,95
+Nicolas,Anelka,Former,2008-2009,Chelsea,ST,RW,LW,,89,84,84,83,87,89,82,68,79,76,68,20,22,17,89
+Freddie,Ljungberg,Former,2001-2002,Arsenal,RW,RW,LW,CAM,85,82,84,79,85,84,74,81,79,81,62,50,56,14,85
+Dwight,Yorke,Former,1998-1999,Manchester United,ST,CF,,,85,85,83,80,86,87,80,69,83,80,78,28,30,14,85
+Adrien,Truffert,Current,2026-2027,AFC Bournemouth,LB,LWB,,,83,73,77,74,65,47,56,83,76,72,71,77,77,16,
+Marcus,Tavernier,Current,2026-2027,AFC Bournemouth,CAM,LW,RW,CM,77,78,80,79,86,82,86,82,87,86,69,66,69,16,
+Didier,Drogba,Former,2009-2010,Chelsea,ST,,,,83,82,78,83,93,92,89,64,75,74,94,30,32,20,91
+Cody,Gakpo,Current,2026-2027,Liverpool,LW,ST,CAM,,84,85,85,83,82,84,82,82,79,78,72,36,38,22,
+Xavi,Simons,Current,2026-2027,Tottenham Hotspur,CAM,LW,RW,CM,83,88,87,83,80,76,80,82,87,86,55,52,55,16,
+Elliot,Anderson,Current,2026-2027,Manchester City,CDM,CM,CAM,,78,82,82,88,85,63,76,82,90,89,77,83,82,17,
+Jack,Grealish,Current,2026-2027,Everton,LW,CAM,LW,,75,90,88,84,79,71,74,82,84,85,52,43,46,15,
+Neco,Williams,Current,2026-2027,Nottingham Forest,RB,LB,RWB,,83,73,77,73,71,53,62,82,75,71,71,77,77,19,
+Michael,Owen,Former,1997-1998,Liverpool,ST,,,,94,79,88,77,92,95,78,62,76,73,64,18,20,10,94
+Tino,Livramento,Current,2026-2027,Newcastle United,RB,LB,RWB,,86,75,80,78,63,45,54,82,75,71,75,81,81,21,
+Antonee,Robinson,Current,2026-2027,Fulham,LB,LWB,,,90,70,77,75,61,43,52,82,76,72,74,80,80,20,
+Ruud,van Nistelrooy,Former,2002-2003,Manchester United,ST,,,,81,80,78,72,95,98,78,62,76,73,82,18,20,17,93
+Robbie,Fowler,Former,1995-1996,Liverpool,ST,,,,79,83,82,75,94,96,84,67,81,78,72,20,22,11,91
+Cole,Palmer,Current,2026-2027,Chelsea,CAM,RW,CF,CM,77,91,84,83,91,84,83,81,87,90,48,46,56,18,
+Johan,Manzambi,Current,2026-2027,Aston Villa,CAM,LW,LW,ST,80,82,82,79,83,82,83,81,85,87,35,29,32,10,
+James,Milner,Former,2009-2010,Aston Villa,CM,CDM,CAM,RW,78,78,81,82,85,73,79,83,82,79,72,80,82,35,81
+Phil,Foden,Current,2026-2027,Manchester City,CAM,RW,LW,CM,84,86,85,83,77,75,82,81,83,78,58,55,58,13,
+Mason,Mount,Current,2026-2027,Manchester United,CAM,CM,LW,,70,78,78,77,80,76,80,81,86,88,67,64,67,18,
+Noni,Madueke,Current,2026-2027,Arsenal,RW,LW,,,78,86,81,81,78,78,76,81,82,82,60,51,54,10,
+Roy,Keane,Former,1999-2000,Manchester United,CDM,CM,,,76,79,82,82,90,67,76,75,89,86,82,95,94,19,92
+Mikkel,Damsgaard,Current,2026-2027,Brentford,CAM,CM,LW,,76,85,83,78,74,69,74,81,85,90,58,55,58,16,
+Ferdi,Kadioglu,Current,2026-2027,Brighton & Hove Albion,LB,RB,LWB,RWB,84,82,83,81,79,60,69,81,80,78,72,78,78,15,
+Costinha,,Current,2026-2027,Brighton & Hove Albion,RB,RWB,,,84,71,76,72,71,53,62,81,74,70,68,74,74,17,
+Timothy,Castagne,Current,2026-2027,Fulham,RB,LB,RWB,LWB,78,69,74,71,64,46,55,81,74,70,73,79,79,20,
+Michael,Carrick,Former,2012-2013,Manchester United,CDM,CM,,,65,81,72,71,92,58,70,74,95,94,72,85,92,21,91
+Luke,Shaw,Current,2026-2027,Manchester United,LB,CB,LWB,,76,74,77,75,65,44,53,81,78,74,79,83,83,18,
+Djed,Spence,Former,2025-2026,Tottenham Hotspur,RB,RWB,LB,,90,78,81,82,65,47,56,77,76,71,76,81,80,20,90
+Ashley,Cole,Former,2003-2004,Arsenal,LB,LWB,,,88,80,83,82,82,48,52,85,84,80,78,94,92,17,92
+Matt,Targett,Current,2026-2027,Hull City,LB,LWB,,,72,68,72,67,61,43,52,81,74,70,74,80,80,18,
+Patrice,Evra,Former,2008-2009,Manchester United,LB,LWB,,,87,79,83,79,66,47,56,84,83,78,82,89,88,16,89
+Enzo,Fernandez,Current,2026-2027,Manchester City,CM,CDM,CAM,,71,84,80,85,86,75,85,80,90,92,69,79,64,16,
+Bryan,Mbeumo,Current,2026-2027,Manchester United,RW,ST,LW,,87,82,84,83,84,84,81,80,78,76,57,45,48,11,
+Rayan,Cherki,Current,2026-2027,Manchester City,CAM,RW,LW,,76,96,93,82,78,69,78,80,82,89,39,36,39,13,
+Florian,Wirtz,Current,2026-2027,Liverpool,CAM,LW,RW,CM,83,90,87,85,84,79,80,80,87,85,57,54,57,16,
+Emi,Buendia,Current,2026-2027,Aston Villa,CAM,RW,LW,,74,84,83,78,76,72,76,80,81,83,59,56,59,12,
+David,Brooks,Current,2026-2027,AFC Bournemouth,RW,CAM,RW,,78,84,83,76,73,73,74,80,78,80,53,44,47,12,
+Keane,Lewis-Potter,Current,2026-2027,Brentford,LW,LB,LWB,ST,83,75,77,74,74,78,73,80,76,75,83,72,74,12,
+Ryan,Sessegnon,Current,2026-2027,Fulham,LW,LB,LW,LWB,83,75,78,74,68,68,67,80,73,72,72,64,66,16,
+Jeremie,Frimpong,Current,2026-2027,Liverpool,RB,RWB,RW,,94,77,84,75,75,57,66,80,75,73,60,74,74,14,
+Ainsley,Maitland-Niles,Current,2026-2027,Everton,RB,CM,RW,LB,82,75,78,77,71,53,62,80,77,73,70,76,76,17,
+Ben,Chilwell,Current,2026-2027,Crystal Palace,LB,LWB,,,77,68,71,69,69,51,60,80,73,69,69,75,75,18,
+Ben,White,Current,2026-2027,Arsenal,RB,CB,,,76,74,75,74,84,44,53,80,83,79,78,83,85,21,
+Youri,Tielemans,Current,2026-2027,Manchester United,CM,CDM,CAM,,63,82,79,74,84,70,87,79,88,88,64,74,74,14,
+Eberechi,Eze,Current,2026-2027,Arsenal,CAM,LW,CM,,82,89,87,87,80,76,83,79,82,84,54,51,54,15,
+Sandro,Tonali,Current,2026-2027,Tottenham Hotspur,CM,CDM,,,79,81,82,86,83,66,81,79,87,81,76,84,88,19,
+Andy,Cole,Former,1993-1994,Newcastle United,ST,,,,87,78,80,75,88,91,79,62,76,73,78,20,22,13,88
+Morgan,Rogers,Current,2026-2027,Chelsea,CAM,LW,ST,RW,85,86,82,92,81,82,80,79,83,85,68,48,52,20,
+Diego,Gomez,Current,2026-2027,Brighton & Hove Albion,CAM,CM,RW,LW,77,81,84,83,79,75,79,79,84,86,74,71,74,19,
+Bradley,Barcola,Current,2026-2027,Liverpool,LW,RW,,,89,86,85,82,79,80,78,79,78,76,49,40,43,15,
+Jacob,Murphy,Current,2026-2027,Newcastle United,RW,RWB,RW,,86,75,79,73,72,73,71,79,75,74,63,54,57,16,
+Alan,Shearer,Former,1994-1995,Blackburn Rovers,ST,,,,81,79,80,75,97,99,95,72,79,77,96,28,30,16,99
+Josko,Gvardiol,Current,2026-2027,Manchester City,LB,CB,,,80,77,76,82,80,73,74,80,82,77,83,85,85,21,
+Michael,Essien,Former,2006-2007,Chelsea,CDM,CM,RB,,79,79,80,90,82,71,89,71,92,89,82,91,89,17,89
+Jayden,Bogle,Current,2026-2027,Leeds United,RB,RWB,,,83,71,76,71,69,52,61,79,72,68,70,76,76,16,
+Oscar,Mingueza,Current,2026-2027,Crystal Palace,RB,CB,RWB,,79,71,74,73,69,49,58,79,76,72,76,80,80,18,
+Jurrien,Timber,Current,2026-2027,Arsenal,RB,LB,CB,,85,77,78,81,80,47,56,79,79,75,78,84,84,19,
+Michael,Kayode,Current,2026-2027,Brentford,RB,RWB,,,87,69,76,71,63,46,55,79,72,68,72,78,78,17,
+Theo,Walcott,Former,2012-2013,Arsenal,RW,ST,LW,,95,76,83,74,78,83,76,76,72,71,45,33,36,13,95
+Ola,Aina,Current,2026-2027,Nottingham Forest,RB,LB,RWB,,86,71,76,73,63,46,55,79,72,68,73,79,79,20,
+Craig,Bellamy,Former,2005-2006,Blackburn Rovers,ST,LW,RW,,89,79,84,77,78,82,80,70,81,78,64,30,34,12,89
+Brooke,Norton-Cuffy,Current,2026-2027,Hull City,RB,RWB,RW,,84,68,76,73,62,45,54,79,69,65,67,73,73,16,
+Jorrel,Hato,Current,2026-2027,Chelsea,LB,CB,LWB,,81,74,76,76,64,44,53,79,76,72,78,82,82,18,
+Vitaliy,Mykolenko,Current,2026-2027,Everton,LB,LWB,,,79,67,72,68,61,44,53,79,72,68,74,80,80,17,
+Ian,Wright,Former,1996-1997,Arsenal,ST,,,,86,78,79,76,92,96,86,62,76,73,76,24,26,12,92
+Kenny,Tete,Current,2026-2027,Fulham,RB,RWB,,,79,67,73,70,60,43,52,79,72,68,74,80,80,18,
+Alexis,Mac Allister,Current,2026-2027,Liverpool,CM,CDM,CAM,,68,85,84,84,85,74,87,78,87,86,72,82,82,15,
+Jack,Rudoni,Current,2026-2027,Coventry City,CM,CAM,LW,,75,84,83,83,80,70,82,78,87,87,58,66,66,18,
+Harvey,Barnes,Current,2026-2027,Newcastle United,LW,RW,LW,,86,80,83,78,80,82,79,78,73,73,50,41,44,12,
+Morgan,Gibbs-White,Current,2026-2027,Nottingham Forest,CAM,CM,RW,,81,87,84,87,79,74,79,78,83,85,59,56,59,15,
+Bruno,Guimaraes,Current,2026-2027,Arsenal,CM,CDM,,,71,85,84,88,85,68,78,78,90,85,73,81,82,19,
+Ngolo,Kante,Former,2016-2017,Chelsea,CDM,CM,,,75,79,86,87,82,52,60,72,89,86,62,96,96,12,94
+Callum,Hudson-Odoi,Current,2026-2027,Nottingham Forest,LW,RW,CAM,,85,85,85,80,76,77,77,78,75,78,47,38,41,14,
+Emile,Smith Rowe,Current,2026-2027,Fulham,CAM,LW,CM,,78,85,85,82,77,73,77,78,83,85,51,48,51,16,
+Christos,Tzolis,Current,2026-2027,Arsenal,LW,RW,LW,,84,80,83,77,77,78,76,78,73,73,51,42,45,14,
+Yeremy,Pino,Current,2026-2027,Crystal Palace,LW,RW,CAM,,84,84,83,78,74,75,75,78,76,78,55,46,49,14,
+Kaoru,Mitoma,Current,2026-2027,Brighton & Hove Albion,LW,LW,RW,,84,92,88,82,74,75,73,78,77,76,61,52,55,14,
+Jamie,Vardy,Former,2015-2016,Leicester City,ST,,,,95,74,82,74,90,91,78,68,82,79,72,48,54,12,95
+Ibrahim,Mbaye,Current,2026-2027,Aston Villa,RW,RW,ST,,90,78,81,75,71,74,70,78,77,76,46,34,37,7,
+Rio,Ngumoha,Current,2026-2027,Liverpool,RW,LW,RW,LW,87,85,84,78,68,68,67,78,73,73,48,39,42,11,
+Sorba,Thomas,Current,2026-2027,Hull City,RW,RW,LW,,83,77,81,74,68,68,67,78,74,73,59,50,53,18,
+Jay,Dasilva,Current,2026-2027,Coventry City,LB,LWB,,,81,71,74,69,59,42,51,78,71,67,67,73,73,12,
+Les,Ferdinand,Former,1995-1996,Newcastle United,ST,,,,84,75,77,76,86,90,82,64,78,75,95,22,24,16,89
+Rico,Henry,Current,2026-2027,Brentford,LB,LWB,,,87,69,75,70,56,39,48,78,71,67,72,78,78,16,
+Tyrick,Mitchell,Current,2026-2027,Crystal Palace,LB,LWB,,,81,68,75,69,56,39,48,78,71,67,74,80,80,15,
+Granit,Xhaka,Current,2026-2027,Sunderland,CDM,CM,,,56,74,73,70,83,62,86,77,89,86,76,78,80,19,
+Justin,Kluivert,Current,2026-2027,AFC Bournemouth,CAM,LW,RW,ST,86,81,82,79,84,83,84,77,81,83,51,45,48,12,
+Alex,Scott,Current,2026-2027,AFC Bournemouth,CM,CAM,CDM,,75,84,85,85,72,72,80,77,89,91,73,78,72,16,
+Claude,Makelele,Former,2004-2005,Chelsea,CDM,,,,75,77,78,73,86,40,48,66,89,82,68,92,94,15,88
+Marcus,Rashford,Current,2026-2027,Manchester United,LW,ST,RW,,88,81,80,79,76,80,83,77,76,75,50,38,41,18,
+John,McGinn,Current,2026-2027,Aston Villa,CM,RW,CAM,CDM,73,80,80,85,83,72,83,77,86,86,72,82,82,16,
+Brenden,Aaronson,Current,2026-2027,Leeds United,CAM,RW,LW,CM,80,81,85,80,77,73,77,77,82,84,60,57,60,15,
+James,Garner,Current,2026-2027,Everton,CM,CDM,RB,,72,76,77,77,77,65,75,77,84,83,71,82,81,18,
+Jeremy,Doku,Current,2026-2027,Manchester City,LW,RW,,,94,96,95,85,70,70,72,77,75,71,38,34,36,12,
+Milan,van Ewijk,Current,2026-2027,Coventry City,RB,RWB,,,89,69,75,70,63,46,55,77,70,66,69,75,75,15,
+Mikel,Merino,Current,2026-2027,Arsenal,CM,CAM,ST,CDM,76,74,72,76,86,86,78,76,88,80,88,74,76,18,
+Rodrigo,Bentancur,Current,2026-2027,Tottenham Hotspur,CM,CAM,CDM,,72,80,78,83,76,64,76,76,88,82,75,85,85,10,
+Oscar,Bobb,Current,2026-2027,Fulham,RW,CAM,LW,,83,90,87,79,74,75,75,76,73,77,50,41,44,13,
+Anthony,Elanga,Current,2026-2027,Newcastle United,RW,LW,ST,,95,76,81,74,74,78,73,76,72,71,49,37,40,14,
+Jamie,Gittens,Current,2026-2027,Chelsea,LW,RW,LW,,88,85,85,79,74,75,73,76,71,71,47,38,41,13,
+Malick,Fofana,Current,2026-2027,Sunderland,LW,RW,,,88,83,84,78,74,75,73,76,71,71,46,37,40,10,
+Dan,Ndoye,Current,2026-2027,Nottingham Forest,RW,LW,RW,,88,77,81,77,73,74,72,76,71,71,58,49,52,15,
+Ole Gunnar,Solskjaer,Former,1998-1999,Manchester United,ST,RW,,,80,78,77,72,93,94,75,68,79,76,74,22,24,13,87
+Andrey,Santos,Current,2026-2027,Manchester United,CM,CDM,,,72,76,77,80,74,62,72,76,86,85,69,79,79,16,
+Tatsuhiro,Sakamoto,Current,2026-2027,Coventry City,RW,RW,,,80,78,79,74,69,70,68,76,72,71,57,48,51,13,
+Riccardo,Calafiori,Current,2026-2027,Arsenal,LB,CB,,,80,76,74,81,78,50,62,76,76,72,83,85,85,22,
+Julian,Araujo,Current,2026-2027,AFC Bournemouth,RB,RWB,,,86,69,75,70,62,45,54,76,69,65,66,72,72,16,
+Kaine,Kesler-Hayden,Current,2026-2027,Coventry City,RB,RWB,LB,,85,68,74,69,61,44,53,76,69,65,67,73,73,15,
+Lewie,Coyle,Current,2026-2027,Hull City,RB,RWB,,,74,64,69,65,58,41,50,76,69,65,71,77,77,15,
+Iliman,Ndiaye,Current,2026-2027,Manchester City,RW,LW,ST,CF,85,89,86,81,84,85,81,75,74,74,48,36,39,12,
+Tugay,Kerimoglu,Former,2005-2006,Blackburn Rovers,CDM,CM,,,58,78,76,72,86,67,92,78,90,90,73,77,78,14,86
+Alex,Iwobi,Current,2026-2027,Fulham,CM,CAM,LW,RW,78,86,83,85,77,67,79,75,84,86,59,67,67,19,
+Amine,Adli,Current,2026-2027,AFC Bournemouth,LW,RW,CAM,,86,83,83,78,74,75,75,75,72,75,51,42,45,14,
+Exequiel,Palacios,Current,2026-2027,Ipswich Town,CM,CDM,,,73,81,80,83,77,65,75,75,85,84,72,82,82,16,
+Jaden,Philogene,Current,2026-2027,Ipswich Town,LW,RW,,,84,85,85,78,74,75,73,75,70,70,54,45,48,16,
+Rio,Ferdinand,Former,2007-2008,Manchester United,CB,,,,85,74,70,80,91,34,36,58,84,79,92,94,97,29,95
+Alejandro,Garnacho,Current,2026-2027,Aston Villa,LW,RW,LW,,82,79,79,75,70,71,69,75,71,70,48,39,42,13,
+Joelinton,,Current,2026-2027,Newcastle United,CM,CDM,CAM,ST,77,78,77,89,82,70,82,74,86,84,82,78,77,18,
+Mohammed,Kudus,Current,2026-2027,Tottenham Hotspur,RW,CAM,LW,ST,90,90,88,86,74,72,80,74,74,78,48,36,39,11,
+Mateus,Fernandes,Current,2026-2027,Tottenham Hotspur,CM,CAM,CDM,,80,83,83,89,79,67,79,74,86,88,73,83,83,19,
+Mohamed,Belloumi,Current,2026-2027,Hull City,LW,ST,LW,CF,85,84,85,78,78,82,77,74,72,72,56,44,47,14,
+Denis,Irwin,Former,1998-1999,Manchester United,LB,RB,,,80,75,78,74,86,58,70,89,86,82,78,88,90,15,88
+Mathias,Jensen,Current,2026-2027,Brentford,CM,CDM,CAM,,68,79,77,73,77,65,77,74,86,88,65,75,75,17,
+Tyler,Dibling,Current,2026-2027,Everton,RW,CAM,LW,,81,86,83,80,70,71,71,74,71,74,52,43,46,13,
+Yankuba,Minteh,Current,2026-2027,Brighton & Hove Albion,RW,RW,LW,,93,78,82,75,70,72,70,74,70,69,53,44,47,16,
+Leighton,Baines,Former,2012-2013,Everton,LB,LWB,,,78,76,78,73,84,62,78,94,86,83,74,85,84,13,87
+Daniel,James,Current,2026-2027,Leeds United,RW,LW,RW,LW,94,74,82,72,70,72,70,74,70,68,53,44,47,11,
+Elliot,Stroud,Current,2026-2027,Hull City,LW,LW,,,82,75,77,73,69,71,69,74,70,69,53,44,47,14,
+Regan,Slater,Current,2026-2027,Hull City,CM,RW,,,73,72,74,75,67,58,68,74,81,80,63,71,71,13,
+Adam,Wharton,Current,2026-2027,Crystal Palace,CDM,CM,,,69,81,78,78,85,52,68,74,88,86,66,76,81,18,
+Moises,Caicedo,Current,2026-2027,Chelsea,CDM,CM,,,79,81,82,88,82,52,68,74,88,84,73,89,88,18,
+Alysson,,Current,2026-2027,Aston Villa,RW,LW,ST,,83,78,81,75,78,82,77,73,71,71,51,39,42,14,
+Daichi,Kamada,Current,2026-2027,Crystal Palace,CAM,CM,LW,,74,79,80,77,75,71,75,73,78,80,74,71,74,18,
+Ryan,Christie,Current,2026-2027,AFC Bournemouth,CM,CAM,CDM,LW,75,81,80,81,74,63,75,73,82,84,64,74,74,15,
+Paul,McGrath,Former,1992-1993,Aston Villa,CB,CDM,,,68,75,72,76,92,37,39,70,88,87,88,92,94,22,90
+Hugo,Larsson,Current,2026-2027,Fulham,CM,CDM,,,74,76,77,79,73,62,72,73,83,82,70,80,80,18,
+Kyle,Walker,Former,2022-2023,Manchester City,RB,CB,RWB,,96,72,77,78,82,36,52,79,83,76,80,87,88,53,96
+Josh,Acheampong,Current,2026-2027,Chelsea,RB,CB,,,83,67,70,70,64,44,53,73,73,69,77,81,81,13,
+Jermain,Defoe,Former,2009-2010,Tottenham Hotspur,ST,,,,88,74,75,72,86,91,82,59,73,70,52,20,22,9,88
+Nordi,Mukiele,Current,2026-2027,Sunderland,RB,CB,RWB,,81,65,72,70,60,41,50,73,70,66,79,83,83,21,
+Leon,Goretzka,Current,2026-2027,Aston Villa,CM,CDM,CAM,,74,76,77,84,85,74,85,72,84,86,73,83,83,22,
+Kiernan,Dewsbury-Hall,Current,2026-2027,Everton,CM,CAM,,,75,81,80,84,79,70,81,72,84,86,64,72,72,16,
+Julio,Enciso,Current,2026-2027,Ipswich Town,CAM,LW,ST,RW,82,86,85,81,79,78,79,72,76,78,48,42,45,11,
+Enzo,Le Fee,Current,2026-2027,Sunderland,CM,CAM,LW,,74,87,83,81,75,67,78,72,81,83,62,70,70,13,
+Brennan,Johnson,Current,2026-2027,Everton,RW,LW,ST,,90,75,81,73,76,82,76,72,70,70,54,42,45,15,
+Dango,Ouattara,Current,2026-2027,Brentford,RW,LW,RWB,ST,88,76,81,76,72,77,72,72,70,70,64,52,55,15,
+Hidemasa,Morita,Current,2026-2027,Hull City,CM,CDM,,,69,75,75,75,71,60,70,72,82,81,73,83,83,15,
+Martin,Zubimendi,Current,2026-2027,Arsenal,CDM,CM,,,67,81,78,79,86,48,64,72,90,85,76,82,87,18,
+Myles,Lewis-Skelly,Current,2026-2027,Arsenal,CDM,CM,LB,LWB,72,82,79,85,81,44,57,72,85,82,74,83,84,6,
+Jordan,Pickford,Current,2026-2027,Everton,GK,,,,52,56,50,36,60,15,17,72,82,80,28,30,64,85,
+Emmanuel,Petit,Former,1997-1998,Arsenal,CDM,CM,LB,,72,75,74,79,82,65,85,80,87,85,80,88,87,20,86
+David,Raya,Current,2026-2027,Arsenal,GK,,,,52,64,54,41,70,14,15,72,86,84,29,28,70,88,
+Quinten,Timber,Current,2026-2027,Crystal Palace,CM,CDM,CAM,,76,75,74,81,77,66,78,71,83,85,70,80,80,17,
+Jack,Hinshelwood,Current,2026-2027,Brighton & Hove Albion,CM,RB,CDM,CAM,74,77,76,79,74,63,75,71,80,82,68,79,78,17,
+Omar,Marmoush,Current,2026-2027,Tottenham Hotspur,LW,ST,CF,,90,81,84,80,74,79,74,71,69,69,47,35,38,10,
+Ismaila,Sarr,Current,2026-2027,Crystal Palace,RW,RW,ST,,92,76,81,76,74,79,74,71,69,69,53,41,44,18,
+Daizen,Maeda,Current,2026-2027,Ipswich Town,LW,ST,CF,LW,85,74,78,73,74,79,74,71,70,69,52,40,43,14,
+Romelu,Lukaku,Former,2016-2017,Everton,ST,,,,86,72,72,81,84,89,82,69,83,80,84,44,48,20,
+Tyrique,George,Current,2026-2027,Everton,LW,RW,ST,,85,79,81,75,72,77,72,71,69,69,49,37,40,13,
+Darren,Bent,Former,2009-2010,Sunderland,ST,,,,85,71,74,71,84,89,76,56,70,67,74,16,18,13,85
+Nicolas,Dominguez,Current,2026-2027,Nottingham Forest,CM,CDM,,,72,75,76,78,73,62,72,71,81,80,71,81,81,17,
+Matheus,Cunha,Current,2026-2027,Manchester United,ST,CAM,LW,,84,87,82,88,83,82,85,70,83,83,76,40,42,17,
+Gustavo,Hamer,Current,2026-2027,Coventry City,CM,CAM,CDM,,72,80,77,77,81,71,82,70,82,84,62,72,72,11,
+Sean,Longstaff,Current,2026-2027,Leeds United,CM,CDM,CAM,,72,74,75,77,77,66,78,70,82,84,70,80,80,20,
+Nicolas,Jackson,Current,2026-2027,Aston Villa,ST,LW,CF,,86,80,81,85,79,83,77,70,81,78,64,30,32,18,
+Joe,Gelhardt,Current,2026-2027,Hull City,CAM,ST,RW,,78,78,79,76,76,75,76,70,74,76,48,42,45,14,
+Matt,Crooks,Current,2026-2027,Hull City,CM,CDM,CAM,RW,83,71,74,79,75,65,76,70,79,81,72,82,82,10,
+Kevin,Schade,Current,2026-2027,Brentford,LW,RW,ST,,90,75,80,74,75,81,75,70,68,68,53,41,44,19,
+Ayyoub,Bouaddi,Current,2026-2027,Manchester City,CDM,CM,,,67,83,81,84,83,62,75,70,91,88,76,80,81,17,
+Sasa,Lukic,Current,2026-2027,Ipswich Town,CM,CDM,,,68,73,75,76,73,62,72,70,80,79,71,81,81,17,
+Chema,Andres,Current,2026-2027,Brighton & Hove Albion,CDM,CM,,,68,73,71,73,65,44,57,70,91,88,75,79,80,11,
+Georginio,Rutter,Current,2026-2027,Brighton & Hove Albion,ST,CAM,CF,RW,81,87,83,85,77,80,74,69,82,82,70,35,37,16,
+Ephron,Mason-Clark,Current,2026-2027,Coventry City,LW,LW,ST,,84,74,78,73,71,76,71,69,67,67,53,41,44,14,
+Kobbie,Mainoo,Current,2026-2027,Manchester United,CM,CDM,CAM,,72,86,86,89,82,62,68,69,84,81,70,80,80,17,
+Ao,Tanaka,Current,2026-2027,Leeds United,CDM,CM,,,70,76,74,77,70,49,62,69,90,87,76,80,81,10,
+Joao,Pedro,Current,2026-2027,Chelsea,ST,CF,CAM,LW,81,86,83,82,85,84,79,68,81,81,72,37,39,16,
+Oliver,McBurnie,Current,2026-2027,Hull City,ST,CF,,,62,72,74,68,82,86,76,68,82,79,88,44,46,16,
+Gabriel,Agbonlahor,Former,2009-2010,Aston Villa,ST,LW,RW,,92,70,78,73,76,82,73,64,75,72,68,22,24,14,92
+Nico,Gonzalez,Current,2026-2027,Newcastle United,CDM,CM,,,68,75,75,77,78,58,71,68,89,86,77,81,82,19,
+Yehor,Yarmoliuk,Current,2026-2027,Brentford,CM,CDM,,,74,74,75,77,68,58,68,68,78,77,67,77,77,16,
+Mamadou,Sangare,Current,2026-2027,Brentford,CDM,CM,,,80,73,72,79,75,55,68,68,89,86,73,77,78,20,
+Reinildo,Mandava,Current,2026-2027,Sunderland,LB,CB,,,80,65,71,69,55,36,45,68,68,64,79,83,83,17,
+Alexander,Isak,Current,2026-2027,Liverpool,ST,CF,,,86,89,86,86,90,90,82,67,81,78,74,24,27,21,
+Kai,Havertz,Current,2026-2027,Arsenal,ST,CAM,CF,CM,80,84,78,78,82,82,76,67,83,83,84,40,44,22,
+Joshua,Zirkzee,Current,2026-2027,Manchester United,ST,CAM,,,78,87,78,79,75,78,72,66,81,80,66,32,34,26,
+Lewis,Cook,Current,2026-2027,AFC Bournemouth,CDM,CM,,,71,75,75,76,72,52,65,66,87,84,74,78,79,14,
+Boubacar,Kamara,Current,2026-2027,Aston Villa,CDM,CM,CB,,72,76,75,78,72,49,62,66,91,84,80,82,82,20,
+Romeo,Lavia,Current,2026-2027,Chelsea,CDM,CM,,,72,79,77,81,68,48,61,66,87,84,77,81,82,17,
+Piero,Hincapie,Current,2026-2027,Arsenal,LB,CB,,,85,68,74,72,49,31,40,66,78,64,82,83,78,8,
+Joachim,Andersen,Current,2026-2027,Fulham,CB,,,,63,65,62,63,70,35,36,66,87,86,86,81,83,22,
+Javier,Mascherano,Former,2008-2009,Liverpool,CDM,CB,,,76,72,72,74,85,42,54,72,91,86,74,93,92,15,89
+Alisson,Becker,Current,2026-2027,Liverpool,GK,,,,51,62,52,40,72,16,15,66,85,83,30,30,72,88,
+Yoane,Wissa,Current,2026-2027,Newcastle United,ST,CF,CAM,LW,83,82,80,80,83,86,79,65,78,78,66,32,34,13,
+Tim,Cahill,Former,2004-2005,Everton,ST,CAM,CM,,73,71,69,69,86,88,74,59,75,75,96,48,52,16,86
+Danny,Welbeck,Current,2026-2027,Chelsea,ST,CF,LW,,76,76,75,74,80,83,74,65,76,73,68,34,36,18,
+Xaver,Schlager,Current,2026-2027,Nottingham Forest,CDM,CM,,,74,74,75,80,76,56,69,65,86,83,76,80,81,16,
+Gilberto,Silva,Former,2003-2004,Arsenal,CDM,CM,,,69,72,72,73,86,56,66,66,86,82,84,91,93,20,90
+Mats,Wieffer,Current,2026-2027,Brighton & Hove Albion,CDM,CM,RB,,71,73,73,76,74,54,67,65,86,83,77,81,82,20,
+Matt,Grimes,Current,2026-2027,Coventry City,CDM,CM,,,64,74,72,70,74,54,67,65,86,83,71,75,76,15,
+Christian,Norgaard,Current,2026-2027,Everton,CDM,CM,,,63,72,72,71,72,53,66,65,86,83,77,81,82,19,
+Jean-Philippe,Mateta,Current,2026-2027,Crystal Palace,ST,CF,,,79,75,76,77,86,89,79,64,78,75,86,38,40,20,
+Vitaly,Janelt,Current,2026-2027,Brentford,CDM,CM,LB,,72,73,73,75,77,58,71,64,85,82,76,80,81,19,
+John Arne,Riise,Former,2004-2005,Liverpool,LB,LW,LWB,,82,69,75,73,78,70,94,83,77,72,74,80,80,20,82
+Sander,Berge,Current,2026-2027,Fulham,CDM,CM,,,70,75,75,80,73,54,67,64,85,82,76,80,81,24,
+Bart,Verbruggen,Current,2026-2027,Brighton & Hove Albion,GK,,,,51,59,50,37,66,13,13,64,83,79,27,26,62,82,
+Benjamin,Sesko,Current,2026-2027,Manchester United,ST,,,,82,69,63,73,81,85,80,63,77,74,89,54,56,29,
+Charalampos,Kostoulas,Current,2026-2027,Brighton & Hove Albion,ST,CF,CAM,,83,82,78,79,80,83,76,63,79,79,66,32,34,17,
+Gonzalo,Garcia,Current,2026-2027,Fulham,ST,LW,CF,,80,76,75,75,78,81,71,63,74,71,63,29,31,16,
+Joao,Gomes,Current,2026-2027,Aston Villa,CDM,CM,,,75,77,77,81,74,55,68,63,84,81,77,81,82,16,
+Pablo,Zabaleta,Former,2012-2013,Manchester City,RB,RWB,LB,,77,71,74,73,65,46,55,81,80,76,79,89,87,16,86
+Tyler,Adams,Current,2026-2027,AFC Bournemouth,CDM,CM,RB,,78,70,71,75,62,43,56,63,84,81,80,84,85,15,
+Frank,Onyeka,Current,2026-2027,Coventry City,CDM,CM,,,75,67,70,74,68,49,62,62,83,80,74,78,79,17,
+Jan Paul,van Hecke,Current,2026-2027,Tottenham Hotspur,CB,,,,69,66,66,69,70,34,34,62,86,82,84,81,82,20,
+Jason,Steele,Current,2026-2027,Brighton & Hove Albion,GK,,,,46,57,48,34,64,15,15,62,83,78,24,24,58,78,
+Gareth,Barry,Former,2007-2008,Aston Villa,CDM,CM,LB,,61,72,71,69,83,57,72,74,85,82,78,83,85,18,82
+Zion,Suzuki,Current,2026-2027,Aston Villa,GK,,,,52,53,50,35,58,15,15,62,77,74,26,26,60,83,
+Emiliano,Martinez,Current,2026-2027,Chelsea,GK,,,,47,53,47,34,68,14,14,62,78,74,29,28,68,87,
+Viktor,Gyokeres,Current,2026-2027,Arsenal,ST,CF,,,83,73,72,82,85,88,82,61,75,72,76,26,28,20,
+Dominic,Solanke,Current,2026-2027,Tottenham Hotspur,ST,CF,,,81,79,76,77,83,80,76,61,75,72,84,28,30,18,
+Gary,Neville,Former,1998-1999,Manchester United,RB,CB,,,76,70,73,69,80,34,44,86,82,76,82,90,92,18,90
+Evanilson,,Current,2026-2027,AFC Bournemouth,ST,CF,,,79,77,76,75,82,85,75,61,75,72,77,28,30,19,
+Ethan,Ampadu,Current,2026-2027,Leeds United,CDM,CB,CM,,68,72,73,73,66,45,58,61,86,83,80,82,83,17,
+Stephen,Mfuni,Current,2026-2027,Coventry City,CB,LB,,,83,65,67,71,72,44,38,61,82,76,84,77,76,11,
+Fabian,Schar,Current,2026-2027,Newcastle United,CB,,,,64,65,64,67,80,44,79,60,82,80,79,77,83,19,
+Ibrahim,Sangare,Current,2026-2027,Nottingham Forest,CDM,CM,,,66,70,71,73,70,52,65,60,81,78,77,81,82,22,
+Abdulkodir,Khusanov,Current,2026-2027,Manchester City,CB,RB,,,82,62,66,71,68,36,35,60,81,75,85,85,83,8,
+Jan,Vertonghen,Former,2018-2019,Tottenham Hotspur,CB,LB,LWB,,81,70,69,77,84,40,56,72,86,82,88,88,88,14,88
+Pau,Torres,Current,2026-2027,Aston Villa,CB,LB,,,69,70,68,72,82,34,34,60,85,83,78,82,85,22,
+Levi,Colwill,Current,2026-2027,Chelsea,CB,LB,,,75,69,69,73,68,33,33,60,83,80,82,82,83,21,
+Marcos,Senesi,Current,2026-2027,Tottenham Hotspur,CB,,,,67,66,65,66,67,32,32,60,84,78,81,80,80,19,
+Emmanuel,Emegha,Current,2026-2027,Chelsea,ST,,,,83,70,70,74,82,86,76,59,73,70,52,18,20,12,
+Chuba,Akpom,Current,2026-2027,Ipswich Town,ST,CAM,CF,,77,77,74,75,77,80,73,59,75,75,63,29,31,17,
+Haji,Wright,Current,2026-2027,Coventry City,ST,LW,,,83,72,73,75,77,81,71,59,70,67,59,25,27,20,
+Lucas,Gourna-Douath,Current,2026-2027,Hull City,CDM,CM,,,72,73,74,78,64,46,59,59,80,77,73,77,78,17,
+Takehiro,Tomiyasu,Current,2026-2027,Crystal Palace,CB,RB,LB,,74,68,68,70,64,35,34,59,80,74,78,78,77,21,
+Pascal,Struijk,Current,2026-2027,Brighton & Hove Albion,CB,LB,,,67,62,63,65,64,35,34,59,80,74,80,80,79,20,
+Erling,Haaland,Current,2026-2027,Manchester City,ST,CF,,,87,78,77,80,95,99,90,58,78,75,89,24,28,24,
+Igor,Thiago,Current,2026-2027,Brentford,ST,CF,,,81,72,74,76,83,87,78,58,72,69,86,45,47,19,
+Liam,Delap,Current,2026-2027,Nottingham Forest,ST,CF,,,81,73,74,78,78,82,76,58,72,69,78,22,24,17,
+Callum,Wilson,Current,2026-2027,Brentford,ST,CF,,,77,72,71,71,80,84,74,58,72,69,60,26,28,13,
+Lisandro,Martinez,Current,2026-2027,Manchester United,CB,LB,CDM,,74,71,65,71,81,37,37,58,82,79,72,85,85,15,
+Taylor,Harwood-Bellis,Current,2026-2027,Aston Villa,CB,RB,,,70,62,61,62,62,34,32,58,79,73,78,78,77,19,
+James,Hill,Current,2026-2027,AFC Bournemouth,CB,RB,,,78,58,62,63,63,33,31,58,79,73,80,80,79,18,
+Jorge,Cuenca,Current,2026-2027,Fulham,CB,LB,,,69,61,63,61,63,32,31,58,79,73,78,78,77,20,
+Lee,Dixon,Former,1998-1999,Arsenal,RB,,,,74,66,69,65,59,40,49,81,79,74,80,88,89,15,87
+William,Saliba,Current,2026-2027,Arsenal,CB,,,,81,72,68,76,88,30,28,58,88,81,88,92,94,21,
+Caoimhin,Kelleher,Current,2026-2027,Brentford,GK,,,,49,55,48,35,62,15,15,58,80,75,25,25,60,82,
+Rodrigo,Muniz,Current,2026-2027,Fulham,ST,CF,,,75,71,73,72,78,83,76,57,71,68,83,20,22,16,
+Jorgen,Strand Larsen,Current,2026-2027,Crystal Palace,ST,CF,,,76,70,71,71,80,84,74,57,71,68,84,20,22,19,
+Tammy,Abraham,Current,2026-2027,Aston Villa,ST,CF,,,77,71,71,71,79,83,73,57,71,68,63,29,31,19,
+Thierno,Barry,Current,2026-2027,Everton,ST,CF,,,81,72,72,74,78,82,72,57,71,68,63,29,31,21,
+Branislav,Ivanovic,Former,2014-2015,Chelsea,RB,CB,,,75,63,68,68,76,62,58,76,76,72,93,89,87,20,89
+Antonin,Kinsky,Current,2026-2027,Tottenham Hotspur,GK,,,,50,54,49,34,56,16,16,57,79,73,28,28,60,81,
+Michele,Di Gregorio,Current,2026-2027,AFC Bournemouth,GK,,,,49,52,47,33,53,15,15,57,79,73,28,28,57,76,
+Dominic,Calvert-Lewin,Current,2026-2027,Leeds United,ST,CF,,,78,71,73,72,82,87,74,56,70,67,90,20,22,19,
+Ederson,,Former,2022-2023,Manchester City,GK,,,,57,66,52,44,74,16,16,74,90,88,28,28,70,88,88
+Brian,Brobbey,Current,2026-2027,Sunderland,ST,CF,,,84,71,72,77,80,85,74,56,70,67,82,50,52,14,
+Chris,Wood,Current,2026-2027,Nottingham Forest,ST,CF,,,61,65,60,60,84,86,70,56,70,67,90,22,24,18,
+Cristian,Romero,Former,2023-2024,Tottenham Hotspur,CB,,,,75,64,65,70,76,38,34,53,78,72,87,89,83,20,86
+Ricardo,Carvalho,Former,2004-2005,Chelsea,CB,,,,75,66,64,68,88,33,34,64,86,82,86,91,93,19,89
+Vincent,Kompany,Former,2011-2012,Manchester City,CB,CDM,,,75,65,65,72,87,40,68,54,82,76,95,94,94,23,94
+Jefferson,Lerma,Current,2026-2027,Crystal Palace,CDM,CM,CB,,68,70,71,73,75,55,68,56,81,78,78,80,81,16,
+Murillo,,Current,2026-2027,Nottingham Forest,CB,,,,79,73,72,81,80,34,54,56,80,74,80,84,84,19,
+Harry,Maguire,Current,2026-2027,Manchester United,CB,,,,64,63,65,69,74,46,42,56,83,74,88,80,73,13,
+Virgil,van Dijk,Current,2026-2027,Liverpool,CB,,,,77,66,64,70,90,44,42,56,84,80,93,87,92,28,
+Kolo,Toure,Former,2003-2004,Arsenal,CB,RB,,,82,61,64,72,76,38,50,56,77,71,84,86,84,17,85
+Kepa,Arrizabalaga,Current,2026-2027,Arsenal,GK,,,,48,52,48,34,53,15,15,56,78,72,28,28,58,77,
+Ledley,King,Former,2009-2010,Tottenham Hotspur,CB,CDM,,,81,65,64,71,86,34,34,54,79,72,90,93,95,22,92
+Micky,van de Ven,Current,2026-2027,Tottenham Hotspur,CB,LB,,,93,66,69,79,76,34,34,55,76,70,79,85,84,27,
+Kristoffer,Ajer,Current,2026-2027,Brentford,CB,RB,,,73,62,64,69,62,34,32,55,76,70,79,79,77,25,
+Tarik,Muharemovic,Current,2026-2027,Leeds United,CB,,,,79,61,64,65,66,33,32,55,79,73,84,83,82,19,
+Marc,Guehi,Current,2026-2027,Manchester City,CB,,,,75,67,67,72,82,33,31,55,79,72,82,86,86,19,
+Malick,Thiaw,Current,2026-2027,Newcastle United,CB,RB,CDM,,73,61,63,66,66,33,31,55,76,70,78,82,78,24,
+James,Trafford,Current,2026-2027,Leeds United,GK,,,,49,51,47,33,56,14,14,55,77,71,26,26,60,83,
+Marcel,Desailly,Former,1998-1999,Chelsea,CB,CDM,,,78,61,63,71,82,38,44,54,78,72,93,91,89,21,90
+Taiwo,Awoniyi,Current,2026-2027,Coventry City,ST,CF,,,79,68,68,73,77,81,70,54,68,65,81,18,18,15,
+Lewis,Dunk,Current,2026-2027,Brighton & Hove Albion,CB,,,,58,62,61,60,65,35,34,54,82,77,84,79,82,22,
+Axel,Disasi,Current,2026-2027,Crystal Palace,CB,RB,,,66,57,61,62,61,35,33,54,75,69,79,79,77,21,
+Bernd,Leno,Current,2026-2027,Fulham,GK,,,,46,49,46,32,53,15,15,54,76,70,27,27,59,80,
+Jeremy,Jacquet,Current,2026-2027,Liverpool,CB,,,,82,58,56,63,64,36,35,53,77,71,84,83,82,27,
+Ronald,Araujo,Current,2026-2027,Liverpool,CB,RB,,,82,60,64,70,64,36,34,63,74,68,83,82,77,23,
+Chris,Richards,Current,2026-2027,Crystal Palace,CB,RB,,,77,59,62,64,61,34,32,53,74,68,80,80,78,21,
+Bafode,Diakite,Current,2026-2027,AFC Bournemouth,CB,RB,,,74,61,64,66,62,34,31,53,74,68,81,81,79,19,
+Laurent,Koscielny,Former,2013-2014,Arsenal,CB,,,,77,61,62,67,76,36,32,51,75,69,83,88,87,20,86
+Sepp,van den Berg,Current,2026-2027,Brentford,CB,RB,,,76,58,61,63,60,34,31,53,74,68,79,79,77,21,
+Ousmane,Diomande,Current,2026-2027,Nottingham Forest,CB,,,,80,65,65,72,64,33,31,53,77,71,82,81,80,20,
+Jacob,Greaves,Current,2026-2027,Ipswich Town,CB,LB,,,68,56,60,61,59,32,30,53,74,68,76,76,74,22,
+Wesley,Fofana,Current,2026-2027,Chelsea,CB,RB,,,79,64,66,72,63,32,29,53,74,68,81,81,79,20,
+Dean,Henderson,Current,2026-2027,Crystal Palace,GK,,,,49,48,46,32,53,14,14,53,75,69,28,28,61,82,
+Konstantinos,Tzolakis,Current,2026-2027,Hull City,GK,,,,50,50,48,34,52,14,14,53,75,69,27,27,59,80,
+Carl,Rushworth,Current,2026-2027,Coventry City,GK,,,,48,49,46,32,50,14,14,53,75,69,25,25,55,77,
+Walter,Benitez,Current,2026-2027,Crystal Palace,GK,,,,47,47,45,31,47,14,14,53,75,69,27,27,54,73,
+Mike,Penders,Current,2026-2027,Chelsea,GK,,,,47,48,44,31,47,14,14,53,75,69,25,25,52,73,
+Matthijs,de Ligt,Current,2026-2027,Manchester United,CB,,,,69,61,63,64,64,42,38,52,66,54,84,84,80,21,
+Dan,Burn,Current,2026-2027,Newcastle United,CB,LB,,,61,54,48,56,70,44,32,52,73,67,90,81,81,23,
+Jaap,Stam,Former,1998-1999,Manchester United,CB,,,,77,55,59,62,82,34,36,50,74,68,94,94,92,24,93
+Maxence,Lacroix,Current,2026-2027,Chelsea,CB,,,,82,62,64,70,64,33,31,52,76,70,82,81,80,20,
+Dara,O'Shea,Current,2026-2027,Ipswich Town,CB,RB,,,68,55,59,58,58,33,31,52,73,67,76,76,74,18,
+Calvin,Bassey,Current,2026-2027,Fulham,CB,LB,,,84,62,66,73,62,31,28,52,73,67,81,81,79,19,
+Senne,Lammens,Current,2026-2027,Manchester United,GK,,,,48,48,45,31,50,15,15,52,74,68,27,27,58,79,
+Robin,Roefs,Current,2026-2027,Sunderland,GK,,,,48,48,46,32,52,14,14,52,74,68,25,25,58,82,
+Djordje,Petrovic,Current,2026-2027,AFC Bournemouth,GK,,,,47,47,44,31,51,14,14,52,74,68,26,26,58,80,
+Benjamin,Lecomte,Current,2026-2027,Fulham,GK,,,,45,46,43,30,48,14,14,52,74,68,25,25,54,76,
+Lukas,Hornicek,Current,2026-2027,Newcastle United,GK,,,,43,45,41,28,52,13,13,52,74,68,26,26,58,81,
+Jake,O'Brien,Current,2026-2027,Everton,CB,RB,,,71,54,60,59,59,35,32,51,72,66,79,79,77,24,
+Sol,Campbell,Former,2003-2004,Arsenal,CB,,,,78,53,57,63,78,38,32,46,70,64,92,90,88,22,89
+Nathan,Collins,Current,2026-2027,Brentford,CB,,,,69,59,60,62,62,34,32,51,75,69,81,80,79,23,
+Charlie,Hughes,Current,2026-2027,Hull City,CB,,,,71,57,60,58,58,33,30,51,75,69,75,74,74,19,
+John,Terry,Former,2004-2005,Chelsea,CB,,,,72,57,56,58,86,46,42,48,78,72,96,94,95,29,94
+Gary,Cahill,Former,2013-2014,Chelsea,CB,,,,67,54,56,57,76,42,36,49,73,67,89,84,84,23,85
+Jamie,Carragher,Former,2005-2006,Liverpool,CB,RB,LB,,67,54,56,57,76,28,28,53,74,68,85,88,89,19,86
+Nico,Elvedi,Current,2026-2027,Leeds United,CB,,,,70,64,67,65,63,32,30,51,75,69,81,80,79,20,
+Antonio,Silva,Current,2026-2027,AFC Bournemouth,CB,,,,72,62,63,64,63,32,29,51,75,69,83,82,81,20,
+Marco,Bizot,Current,2026-2027,Aston Villa,GK,,,,46,46,44,30,46,14,14,51,73,67,25,25,53,74,
+Sami,Hyypia,Former,2001-2002,Liverpool,CB,,,,60,54,54,54,80,44,36,52,76,70,94,86,89,23,88
+John,Victor,Current,2026-2027,Nottingham Forest,GK,,,,46,46,44,30,45,14,14,51,73,67,25,25,52,72,
+Luka,Vuskovic,Current,2026-2027,Brighton & Hove Albion,CB,,,,65,65,65,66,72,48,46,50,74,68,88,78,77,22,
+Nemanja,Vidic,Former,2008-2009,Manchester United,CB,,,,74,52,54,57,78,42,34,40,70,62,97,94,90,23,92
+Martin,Keown,Former,1998-1999,Arsenal,CB,RB,,,72,52,54,56,70,32,28,48,69,63,88,88,84,20,86
+Jarrad,Branthwaite,Current,2026-2027,Everton,CB,,,,74,62,63,66,76,34,32,50,74,68,88,83,82,24,
+Edwin,van der Sar,Former,2008-2009,Manchester United,GK,,,,47,58,46,36,72,14,16,66,84,81,30,26,72,91,91
+Tyrone,Mings,Current,2026-2027,Aston Villa,CB,,,,73,55,58,61,62,34,32,50,74,68,83,82,81,22,
+Hugo,Lloris,Former,2017-2018,Tottenham Hotspur,GK,,,,43,49,48,33,58,14,14,58,79,74,26,28,68,87,87
+Tony,Adams,Former,1997-1998,Arsenal,CB,,,,70,52,53,55,82,40,34,49,73,67,93,90,92,22,90
+Peter,Schmeichel,Former,1995-1996,Manchester United,GK,,,,52,52,47,35,70,18,20,66,79,78,38,32,72,92,92
+Ruben,Dias,Current,2026-2027,Manchester City,CB,,,,66,62,62,63,78,32,30,50,80,73,84,84,88,21,
+Sven,Botman,Current,2026-2027,Newcastle United,CB,,,,67,61,61,62,65,31,30,50,78,73,87,80,79,23,
+Mark,Travers,Current,2026-2027,Everton,GK,,,,46,45,43,29,46,13,13,50,72,66,25,25,54,75,
+Pepe,Reina,Former,2007-2008,Liverpool,GK,,,,47,56,47,35,68,15,16,70,85,84,26,26,66,87,87
+Hakon,Valdimarsson,Current,2026-2027,Brentford,GK,,,,46,45,43,29,45,13,13,50,72,66,24,24,52,74,
+Jaka,Bijol,Current,2026-2027,Leeds United,CB,,,,62,54,57,56,60,34,32,49,73,67,80,79,78,20,
+Kevin,Danso,Current,2026-2027,Sunderland,CB,,,,75,57,60,62,61,33,31,49,73,67,81,80,79,22,
+Jens,Lehmann,Former,2003-2004,Arsenal,GK,,,,48,50,46,33,60,15,15,56,78,74,32,32,66,88,88
+Ayden,Heaven,Current,2026-2027,Manchester United,CB,,,,64,60,61,62,60,37,34,48,72,66,81,79,78,5,
+Joe,Rodon,Current,2026-2027,Leeds United,CB,,,,66,54,58,57,59,32,29,48,72,66,79,78,77,22,
+James,Tarkowski,Current,2026-2027,Everton,CB,,,,60,54,57,55,70,34,28,48,72,66,88,81,79,18,
+Matz,Sels,Current,2026-2027,Nottingham Forest,GK,,,,45,44,43,29,54,14,14,48,71,66,26,24,60,81,
+Michael,Keane,Current,2026-2027,Everton,CB,,,,60,52,54,53,57,36,33,47,71,65,77,76,75,21,
+Nikola,Milenkovic,Current,2026-2027,Nottingham Forest,CB,,,,65,55,58,58,70,38,32,47,71,65,89,80,79,23,
+Carlo,Cudicini,Former,2002-2003,Chelsea,GK,,,,48,47,44,30,54,13,13,50,72,66,25,24,60,85,85
+Dan,Ballard,Current,2026-2027,Sunderland,CB,,,,65,53,57,56,58,33,30,47,71,65,85,76,75,19,
+John,Egan,Current,2026-2027,Hull City,CB,,,,62,53,55,54,56,33,30,47,71,65,76,75,74,20,
+Christian,Walton,Current,2026-2027,Ipswich Town,GK,,,,44,41,41,27,42,13,13,47,69,63,24,24,51,73,
+Ethan,Pinnock,Current,2026-2027,Coventry City,CB,,,,63,52,55,54,58,33,30,46,70,64,86,76,77,22,
+Petr,Cech,Former,2004-2005,Chelsea,GK,,,,46,47,43,31,68,14,14,52,75,70,28,26,70,92,92
+Aurele,Amenda,Current,2026-2027,Coventry City,CB,,,,73,54,58,59,59,32,29,46,70,64,80,79,78,20,
+Issa,Diop,Current,2026-2027,Ipswich Town,CB,,,,67,54,58,58,57,32,29,46,70,64,77,76,75,22,
+Ben,Wilson,Current,2026-2027,Coventry City,GK,,,,44,40,41,26,40,12,12,46,68,62,23,23,49,71,
+Jack,Butland,Current,2026-2027,Hull City,GK,,,,44,40,40,26,40,12,12,46,68,62,23,23,50,72,
+Tim,Howard,Former,2003-2004,Manchester United,GK,,,,48,44,42,29,52,14,15,50,71,66,26,26,58,82,82
+Joe,Hart,Former,2011-2012,Manchester City,GK,,,,49,42,41,28,54,12,12,48,72,64,26,26,60,87,87
+Shay,Given,Former,2005-2006,Newcastle United,GK,,,,49,43,42,28,56,12,12,46,70,64,26,26,62,87,87
+Ben,Foster,Former,2010-2011,Birmingham City,GK,,,,47,42,41,28,50,12,12,50,70,64,26,24,58,82,82
+David,Seaman,Former,1998-1999,Arsenal,GK,,,,43,48,41,31,66,12,12,52,76,72,28,24,68,88,88
+Semi,Ajayi,Current,2026-2027,Hull City,CB,CDM,,,78,55,59,61,61,34,30,45,69,63,81,82,81,22,
+Bobby,Thomas,Current,2026-2027,Coventry City,CB,,,,66,52,57,55,57,33,29,45,69,63,79,78,77,20,
+Gabriel,Magalhaes,Current,2026-2027,Arsenal,CB,,,,64,61,63,63,80,46,36,44,74,64,94,90,90,21,
+Nick,Pope,Current,2026-2027,Newcastle United,GK,,,,46,38,41,25,46,12,11,44,65,58,28,26,62,80,
+Nigel,Martyn,Former,1999-2000,Leeds United,GK,,,,44,41,40,27,56,12,12,48,70,64,26,24,62,86,86
+Gianluigi,Donnarumma,Current,2026-2027,Manchester City,GK,,,,49,42,46,29,64,14,14,42,66,60,30,26,66,86,
+Mark,Schwarzer,Former,2009-2010,Fulham,GK,,,,41,40,39,26,52,11,11,48,70,64,26,24,60,83,83
+Neville,Southall,Former,1994-1995,Everton,GK,,,,42,40,39,26,58,12,12,46,67,62,26,24,65,87,87
+Brad,Friedel,Former,2002-2003,Blackburn Rovers,GK,,,,40,39,38,25,52,11,11,46,68,62,26,24,62,83,83
